@@ -2,15 +2,149 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Sistema de Gestión de Donaciones</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Proyecto Web - Semana 4</title>
+    <!-- Bootstrap CDN CSS -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <!-- Archivo CSS Personalizado -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Sistema de Gestión de Donaciones</h1>
+    <!-- HEADER & NAV -->
+    <header class="custom-header text-white text-center py-2">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Mi Sitio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-    <h2>Aplicación para registrar donaciones, gastos y controlar los fondos disponibles.</h2>
+    <!-- MAIN CONTENT -->
+    <main class="container my-5">
 
-    <h3>Desarrollado por Jordy Quisoe</h3>
+        <!-- SECTION: INICIO -->
+        <section id="inicio" class="mb-5 p-5 bg-light rounded text-center custom-hero">
+            <h1 class="display-4 fw-bold text-primary">Bienvenidos a Nuestro Sitio</h1>
+            <p class="lead text-muted m-3">Descubre soluciones web modernas y adaptables a cualquier dispositivo.</p>
+            <a href="#contacto" class="btn btn-primary btn-lg p-3">Contáctanos Hoy</a>
+        </section>
 
+        <!-- SECTION: QUIÉNES SOMOS -->
+        <section id="quienes-somos" class="mb-5 py-3">
+            <h2 class="text-center mb-4">Quiénes Somos</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3">
+                    <img src="https://unsplash.com" class="img-fluid rounded shadow" alt="Equipo de trabajo">
+                </div>
+                <div class="col-md-6">
+                    <article>
+                        <h3>Nuestro Equipo</h3>
+                        <p>Somos un grupo de profesionales apasionados por el desarrollo web y el diseño interactivo. Nos enfocamos en crear experiencias digitales únicas y funcionales.</p>
+                        <p>Aplicamos las mejores prácticas del mercado para asegurar que cada proyecto sea escalable, rápido y seguro.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: SERVICIOS O PRODUCTOS -->
+        <section id="productos" class="mb-5 py-3">
+            <h2 class="text-center mb-4">Nuestros Servicios</h2>
+            <!-- Sistema de Grillas de Bootstrap -->
+            <div class="row text-center">
+                <!-- Tarjeta 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 custom-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Diseño Web</h5>
+                            <p class="card-text text-muted">Interfaces atractivas, modernas e intuitivas centradas en la experiencia del usuario.</p>
+                            <a href="#" class="btn btn-outline-primary">Saber más</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tarjeta 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 custom-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Desarrollo Frontend</h5>
+                            <p class="card-text text-muted">Código limpio y estructurado utilizando HTML5, CSS3, JavaScript y Bootstrap.</p>
+                            <a href="#" class="btn btn-outline-primary">Saber más</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tarjeta 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 custom-card">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Optimización SEO</h5>
+                            <p class="card-text text-muted">Posicionamos tu sitio web en los principales motores de búsqueda de internet.</p>
+                            <a href="#" class="btn btn-outline-primary">Saber más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: CONTACTO -->
+        <section id="contacto" class="mb-5 py-3">
+            <h2 class="text-center mb-4">Contacto</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <!-- Formulario de Contacto -->
+                    <form class="p-4 bg-white rounded shadow-sm border">
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="correo" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="correo" placeholder="nombre@correo.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto</label>
+                            <input type="text" class="form-control" id="asunto" placeholder="Motivo de tu mensaje" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Enviar Formulario</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ASIDE: ENLACES Y REDES -->
+        <aside class="text-center my-4 p-4 bg-light rounded border">
+            <h4 class="mb-3">Conéctate con Nosotros</h4>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="mailto:info@correo.com" class="btn btn-dark btn-sm">📧 Enviar Correo</a>
+                <a href="https://github.com" target="_blank" class="btn btn-secondary btn-sm">💻 GitHub</a>
+                <a href="https://google.com" target="_blank" class="btn btn-danger btn-sm">📍 Ubicación</a>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap CDN JavaScript Bundle (Necesario para que el menú responsivo funcione) -->
+    <script src="https://jsdelivr.net"></script>
 </body>
 </html>

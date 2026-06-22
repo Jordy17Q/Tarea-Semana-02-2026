@@ -1,0 +1,44 @@
+/* --- ESTILOS GENERALES CSS3 --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333333;
+}
+
+/* Efectos visuales y sombras para las Tarjetas */
+.custom-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto Hover al pasar el mouse por encima */
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos personalizados para la sección de Inicio (Hero) */
+.custom-hero {
+    border-left: 5px solid #0d6efd;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+/* --- MEDIA QUERY PARA PANTALLAS PEQUEÑAS (Móviles) --- */
+@media (max-width: 576px) {
+    /* Reduce el tamaño del texto principal en móviles */
+    .custom-hero h1 {
+        font-size: 1.8rem !important;
+    }
+    
+    /* Reduce los márgenes internos para que quepa mejor en celulares */
+    .custom-hero {
+        padding: 2rem 1rem !important;
+    }
+
+    /* Modifica los fondos o bordes en pantallas pequeñas */
+    body {
+        background-color: #ffffff;
+    }
+}
